@@ -6,16 +6,17 @@ To write a python program to find the inverse of a matrix
 2. 	Anaconda – Python 3.7 Installation / Moodle-Code Runner
 ## Algorithm:
 Step1 :
-Import the numpy module to use the built-in functions for calculation
+Step 1: Import the NumPy module to use the built-in functions for matrix calculations.
 
-Step 2:
-Prepare the lists from each linear equations and assign in np.array()
+Step 2: Define the given square matrix using np.array().
 
-Step 3:
-Using the np.linalg.matrix_rank(), we can find the rank of the given matrix
+Step 3: Use the np.linalg.inv() function to calculate the inverse of the given matrix.
 
-Step 4:
-End the program
+Step 4: Store the calculated inverse in a variable.
+
+Step 5: Display the inverse matrix using the print() statement.
+
+Step 6: End the program.
 
 ## Program:
 ```
